@@ -1,0 +1,12 @@
+[
+  {"id": 101, "from_name": "Gita Rao", "from_email": "gita@example.com", "subject": "Regarding Tuesday", "body": "Hi, something urgent has come up and Tuesday no longer works for me. Would Wednesday afternoon be okay instead?", "expected": "reschedule"},
+  {"id": 102, "from_name": "Nikhil T", "from_email": "nikhil@example.com", "subject": "Slot for my interview", "body": "Sorry for the trouble, my train is delayed and I will miss the 3 PM slot. Can we shift it to the evening?", "expected": "reschedule"},
+  {"id": 103, "from_name": "Farah Ali", "from_email": "farah@example.com", "subject": "Interested in joining your team", "body": "Hello, I recently finished my B.Tech in ECE and would love to be considered for any AI roles. My profile is below.", "expected": "application"},
+  {"id": 104, "from_name": "Sanjay M", "from_email": "sanjay@example.com", "subject": "Profile for review", "body": "Please find my details and projects. I'd be glad to work with you as an AI engineer.", "expected": "application"},
+  {"id": 105, "from_name": "Isha Kapoor", "from_email": "isha@example.com", "subject": "Quick question", "body": "Will I be working from the office or can I work remotely? Also is there a notice period?", "expected": "query"},
+  {"id": 106, "from_name": "Yash V", "from_email": "yash@example.com", "subject": "Offer letter", "body": "I haven't heard back since the last round. Do you know how much longer this will take?", "expected": "query"},
+  {"id": 107, "from_name": "Newsletter", "from_email": "news@jobs.example", "subject": "Top 10 jobs this week", "body": "Here are this week's trending jobs picked for you. Manage your preferences at any time.", "expected": "other"},
+  {"id": 108, "from_name": "Ritu S", "from_email": "ritu@example.com", "subject": "Thanks", "body": "Thanks a lot for your time and the feedback. Wishing you a great week ahead.", "expected": "other"},
+  {"id": 109, "from_name": "Omar F", "from_email": "omar@example.com", "subject": "Can't do the interview time", "body": "I can't do 10 AM on Friday. I have a lecture. Is there any other option?", "expected": "reschedule"},
+  {"id": 110, "from_name": "Leena D", "from_email": "leena@example.com", "subject": "Job enquiry", "body": "I want to know how to apply for the AI Engineer fresher opening. Where should I send my resume?", "expected": "application"}
+]
